@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "playbook_id": "simon-says",
+  "title": "Simon Says Playbook",
+  "description": "Shared planning context and reusable skill inputs for Codex-assisted development across repositories, centered on Simon Willison-inspired planning and workflow guidance.",
+  "default_entrypoints": [
+    {
+      "id": "simon_recent_planning_context",
+      "path": "playbook/simon-willison/synthesized/recent-planning-context.md",
+      "priority": 1,
+      "role": "primary",
+      "purpose": "Primary recent Simon Willison planning context from November 2025 to April 2026."
+    },
+    {
+      "id": "simon_agentic_planning_notes",
+      "path": "playbook/simon-willison/synthesized/agentic-planning-notes.md",
+      "priority": 2,
+      "role": "supplemental",
+      "purpose": "Broader synthesized notes on Simon Willison's agentic planning and workflow ideas."
+    },
+    {
+      "id": "simon_podcast_takeaways",
+      "path": "playbook/simon-willison/synthesized/podcast-development-takeaways.md",
+      "priority": 3,
+      "role": "supplemental",
+      "purpose": "Operational takeaways from the podcast transcript, including anti-patterns and template-related guidance."
+    }
+  ],
+  "planning_contract": {
+    "required_sections": [
+      "objective",
+      "current_context",
+      "affected_areas",
+      "assumptions",
+      "risks",
+      "verification",
+      "manual_testing",
+      "task_breakdown",
+      "execution_mode",
+      "done_criteria"
+    ],
+    "default_rules": [
+      "Start from repo reality and current tests.",
+      "Prefer small reviewable tasks.",
+      "Include verification for every task.",
+      "Separate prototype work from production work.",
+      "Use subagents only for bounded parallel work.",
+      "Flag security, data exposure, and automation risks explicitly."
+    ]
+  }
+}
